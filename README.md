@@ -24,6 +24,10 @@ The fixed NExScI TAP query spans BJD 2459700–2459713 and returns 2,000 rows. T
 
 The aggregate RMS changes by a factor of six across the precomputed thresholds. The fourth observed night dominates the loose-cut result. Pairwise velocity differences also increase from sub-hour to multi-day separation, but the sample is too short and discontinuous to identify the solar rotation period.
 
+![Nightly weighted NEID radial velocities and pairwise velocity differences versus time separation](research/neid-variability.png)
+
+[Download the evidence from the study page](https://biswajit1999.github.io/rv-activity-disentangler/#downloads), including all three diagnostic tables and the input ledger. The timeline reports how many visible points hit the display limit and can show the full range of the displayed rows.
+
 This supports a quality-selection sensitivity result. It does **not** establish an activity correction, a planet recovery, or a causal explanation for the fourth night.
 
 ## Evidence path
