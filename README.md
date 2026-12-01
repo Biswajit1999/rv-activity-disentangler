@@ -30,6 +30,10 @@ The aggregate RMS changes by a factor of six across the precomputed thresholds. 
 
 This supports a quality-selection sensitivity result. It does **not** establish an activity correction, a planet recovery, or a causal explanation for the fourth night.
 
+## Date-level sensitivity audit
+
+The [UTC-date influence analysis](docs/NEID_NIGHT_INFLUENCE.md) shows that omitting 2022-05-03 reduces unweighted RMS from 6.96 to 1.24 m/s, without establishing its cause. [Full numerical ledger](research/neid-night-influence.json).
+
 ## Evidence path
 
 1. `scripts/build_neid_solar.py` submits a fixed ADQL query to the official NExScI service.
