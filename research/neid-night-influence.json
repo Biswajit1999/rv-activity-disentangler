@@ -1,0 +1,84 @@
+{
+  "source_blob_sha": "46c77b1a280925dc52a53ef2de973b72aefcf69d",
+  "execution": "Equivalent JavaScript calculation evaluated directly on repository JSON; standalone Node CLI not executed in this environment",
+  "accepted": 635,
+  "utc_dates": 4,
+  "bjd_floor_groups": 4,
+  "full": {
+    "n": 635,
+    "mean_mps": -4.172047244094489,
+    "rms_mps": 6.96254674857659,
+    "median_mps": -3.05,
+    "scaled_mad_mps": 1.7791199999999996
+  },
+  "nights": [
+    {
+      "date": "2022-04-30",
+      "n": 142,
+      "mean_mps": -2.738732394366198,
+      "rms_mps": 1.2211803682370213,
+      "median_mps": -2.5,
+      "scaled_mad_mps": 1.03782,
+      "omit_date": {
+        "n": 493,
+        "mean_mps": -4.584888438133877,
+        "rms_mps": 7.8261303506550695,
+        "median_mps": -3.25,
+        "scaled_mad_mps": 1.9273799999999999
+      },
+      "omit_rms_ratio": 1.1240327186679255
+    },
+    {
+      "date": "2022-05-01",
+      "n": 166,
+      "mean_mps": -1.8746987951807226,
+      "rms_mps": 0.8106547069214924,
+      "median_mps": -1.85,
+      "scaled_mad_mps": 0.7413,
+      "omit_date": {
+        "n": 469,
+        "mean_mps": -4.985181236673776,
+        "rms_mps": 7.929275532368601,
+        "median_mps": -3.65,
+        "scaled_mad_mps": 1.7791199999999996
+      },
+      "omit_rms_ratio": 1.1388470079557667
+    },
+    {
+      "date": "2022-05-02",
+      "n": 157,
+      "mean_mps": -3.809872611464968,
+      "rms_mps": 0.7490001720009891,
+      "median_mps": -3.85,
+      "scaled_mad_mps": 0.7412999999999993,
+      "omit_date": {
+        "n": 478,
+        "mean_mps": -4.29100418410042,
+        "rms_mps": 8.009865297734322,
+        "median_mps": -2.35,
+        "scaled_mad_mps": 1.63086
+      },
+      "omit_rms_ratio": 1.1504217618893322
+    },
+    {
+      "date": "2022-05-03",
+      "n": 170,
+      "mean_mps": -7.9470588235294075,
+      "rms_mps": 12.54707571494409,
+      "median_mps": -5.2,
+      "scaled_mad_mps": 6.52344,
+      "omit_date": {
+        "n": 465,
+        "mean_mps": -2.791935483870968,
+        "rms_mps": 1.2371248822702967,
+        "median_mps": -2.75,
+        "scaled_mad_mps": 1.4826
+      },
+      "omit_rms_ratio": 0.17768281161246238
+    }
+  ],
+  "within_variance_mps2": 42.79035658840115,
+  "between_variance_mps2": 5.68670063771328,
+  "between_fraction": 0.11730705127558509,
+  "variance_identity_residual_mps2": 7.105427357601002e-15
+}
