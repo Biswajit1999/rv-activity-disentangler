@@ -1,0 +1,170 @@
+{
+  "source": "public/data/neid-solar-2459700-2459713.json",
+  "query_sha256": "d7bfdc7253d937e73ec31e0ab459860e53a9a84d672c2d0e37ac52c290859bd9",
+  "accepted": 635,
+  "lag_seconds": [
+    60,
+    180
+  ],
+  "minimum_pairs": 10,
+  "dates": [
+    {
+      "date": "2022-04-30",
+      "n_exposures": 142,
+      "n_fixed_pairs": 58,
+      "cuts": [
+        {
+          "snr_min": 10,
+          "n_pairs": 58,
+          "median_lag_seconds": 82.74917900562286,
+          "median_abs_delta_over_sqrt2_mps": 0.6363961030678766,
+          "median_abs_delta_over_formal_error": 2.828427124746364,
+          "adequate": true
+        },
+        {
+          "snr_min": 100,
+          "n_pairs": 58,
+          "median_lag_seconds": 82.74917900562286,
+          "median_abs_delta_over_sqrt2_mps": 0.6363961030678766,
+          "median_abs_delta_over_formal_error": 2.828427124746364,
+          "adequate": true
+        },
+        {
+          "snr_min": 200,
+          "n_pairs": 58,
+          "median_lag_seconds": 82.74917900562286,
+          "median_abs_delta_over_sqrt2_mps": 0.6363961030678766,
+          "median_abs_delta_over_formal_error": 2.828427124746364,
+          "adequate": true
+        },
+        {
+          "snr_min": 400,
+          "n_pairs": 33,
+          "median_lag_seconds": 82.72194117307663,
+          "median_abs_delta_over_sqrt2_mps": 0.5656854249492862,
+          "median_abs_delta_over_formal_error": 2.8284271247464305,
+          "adequate": true
+        }
+      ]
+    },
+    {
+      "date": "2022-05-01",
+      "n_exposures": 166,
+      "n_fixed_pairs": 67,
+      "cuts": [
+        {
+          "snr_min": 10,
+          "n_pairs": 67,
+          "median_lag_seconds": 82.69603103399277,
+          "median_abs_delta_over_sqrt2_mps": 0.6363961030678766,
+          "median_abs_delta_over_formal_error": 2.8284271247464305,
+          "adequate": true
+        },
+        {
+          "snr_min": 100,
+          "n_pairs": 67,
+          "median_lag_seconds": 82.69603103399277,
+          "median_abs_delta_over_sqrt2_mps": 0.6363961030678766,
+          "median_abs_delta_over_formal_error": 2.8284271247464305,
+          "adequate": true
+        },
+        {
+          "snr_min": 200,
+          "n_pairs": 67,
+          "median_lag_seconds": 82.69603103399277,
+          "median_abs_delta_over_sqrt2_mps": 0.6363961030678766,
+          "median_abs_delta_over_formal_error": 2.8284271247464305,
+          "adequate": true
+        },
+        {
+          "snr_min": 400,
+          "n_pairs": 52,
+          "median_lag_seconds": 82.69259110093117,
+          "median_abs_delta_over_sqrt2_mps": 0.6010407640085814,
+          "median_abs_delta_over_formal_error": 3.0052038200429068,
+          "adequate": true
+        }
+      ]
+    },
+    {
+      "date": "2022-05-02",
+      "n_exposures": 157,
+      "n_fixed_pairs": 65,
+      "cuts": [
+        {
+          "snr_min": 10,
+          "n_pairs": 65,
+          "median_lag_seconds": 82.73320645093918,
+          "median_abs_delta_over_sqrt2_mps": 0.5656854249492862,
+          "median_abs_delta_over_formal_error": 2.8284271247460286,
+          "adequate": true
+        },
+        {
+          "snr_min": 100,
+          "n_pairs": 65,
+          "median_lag_seconds": 82.73320645093918,
+          "median_abs_delta_over_sqrt2_mps": 0.5656854249492862,
+          "median_abs_delta_over_formal_error": 2.8284271247460286,
+          "adequate": true
+        },
+        {
+          "snr_min": 200,
+          "n_pairs": 65,
+          "median_lag_seconds": 82.73320645093918,
+          "median_abs_delta_over_sqrt2_mps": 0.5656854249492862,
+          "median_abs_delta_over_formal_error": 2.8284271247460286,
+          "adequate": true
+        },
+        {
+          "snr_min": 400,
+          "n_pairs": 41,
+          "median_lag_seconds": 82.73320645093918,
+          "median_abs_delta_over_sqrt2_mps": 0.5656854249492862,
+          "median_abs_delta_over_formal_error": 2.8284271247464305,
+          "adequate": true
+        }
+      ]
+    },
+    {
+      "date": "2022-05-03",
+      "n_exposures": 170,
+      "n_fixed_pairs": 74,
+      "cuts": [
+        {
+          "snr_min": 10,
+          "n_pairs": 74,
+          "median_lag_seconds": 83.45030173659325,
+          "median_abs_delta_over_sqrt2_mps": 4.242640687119285,
+          "median_abs_delta_over_formal_error": 8.39224862486251,
+          "adequate": true
+        },
+        {
+          "snr_min": 100,
+          "n_pairs": 51,
+          "median_lag_seconds": 82.5958102941513,
+          "median_abs_delta_over_sqrt2_mps": 2.899137802864861,
+          "median_abs_delta_over_formal_error": 8.746427842267991,
+          "adequate": true
+        },
+        {
+          "snr_min": 200,
+          "n_pairs": 36,
+          "median_lag_seconds": 82.59277269244194,
+          "median_abs_delta_over_sqrt2_mps": 2.0506096654410118,
+          "median_abs_delta_over_formal_error": 6.894291116568998,
+          "adequate": true
+        },
+        {
+          "snr_min": 400,
+          "n_pairs": 0,
+          "median_lag_seconds": null,
+          "median_abs_delta_over_sqrt2_mps": null,
+          "median_abs_delta_over_formal_error": null,
+          "adequate": false
+        }
+      ]
+    }
+  ],
+  "scope": "Fixed disjoint adjacent pairs within UTC date, then nested endpoint SNR cuts. Descriptive only; no independent instrument comparison, causal inference, or inference from correlated exposures.",
+  "input_git_blob_sha": "46c77b1a280925dc52a53ef2de973b72aefcf69d"
+}
