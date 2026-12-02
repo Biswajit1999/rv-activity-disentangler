@@ -10,7 +10,13 @@ Reproduce from the repository root:
 
 ```sh
 node scripts/neid-night-influence.mjs
-node --test tests/neid-night-influence.test.mjs
+npm test -- tests/neid-night-influence.test.mjs
 ```
 
-[Machine-readable result](../research/neid-night-influence.json). The equivalent numerical calculation was executed on the retained JSON; standalone Node execution and remote CI have not been verified. No new spectra were downloaded. AI-assisted development; scientific review remains necessary.
+[Machine-readable result](../research/neid-night-influence.json). The equivalent numerical calculation was executed on the retained JSON; the standalone calculation was verified, but the prior CI run failed because a node:test suite was discovered by Vitest. The suite now registers with Vitest; the updated remote run must be checked separately. No new spectra were downloaded. AI-assisted development; scientific review remains necessary.
+
+## Short-lag repeatability extension (protocol, 2026-12-02)
+
+Question: does increasing the S/N threshold improve short-lag repeatability on each UTC observing date, rather than only reducing the pooled scatter? Existing solar-quality literature already establishes the importance of observing conditions, so this is a bounded reproducibility check, not a claimed new effect. Search on 2 December: web-indexed ADS/arXiv and official NEID documentation for NEID solar RV quality, S/N, differential extinction, and contemporaneous HARPS-N. Sources: Lin et al. (2022), https://arxiv.org/abs/2112.05711; https://arxiv.org/abs/2408.13318; Collier Cameron et al. (2019), https://doi.org/10.1093/mnras/stz1215; https://arxiv.org/abs/2510.27635; archive https://neid.ipac.caltech.edu/help_solar.php. Independent HARPS-N is a relevant follow-up, but no matched exposure series is used in this test.
+
+Before computing: retain the existing analysisPass sample, sort each UTC date by BJD, construct disjoint adjacent pairs in chronological order (indices 0–1, 2–3, etc.), and retain only lags from 60 through 180 seconds inclusive. Apply S/N cuts 10, 100, 200 and 400 to both endpoints of those fixed pairs, without re-pairing. Report per-date count, median absolute RV difference divided by sqrt(2), and median absolute difference divided by quadrature formal errors. Treat groups below 10 pairs as descriptive sparse groups; compare each date with its own baseline, not a pooled claim. A lower strict-cut statistic on every adequately sampled date would support consistent descriptive improvement; otherwise retain mixed or inconclusive outcomes. No p-values: time correlations and quality selection remain. The TOP 2000 query is capped and not necessarily complete for the requested interval. No causal attribution to clouds or activity without independent data.
