@@ -91,3 +91,5 @@ The [paired stellar control](research/neid-stellar-control/) tests a small match
 The [expanded two-star test](research/neid-stellar-extended/) holds dates and weights fixed while comparing wavelength coverage. The apparent control-star shift shrinks to near zero when restricted to orders both stars can use.
 
 The [2024 laser-comb follow-up](research/neid-comb-upgrade-2024/) compares the newly covered band with two comparison bands on season-matched HD 185144 spectra, recording the simultaneous change in the etalon master.
+
+The [Tau Ceti replication](research/neid-comb-replication/) tests the same order fingerprint on a second star, including observations during the 2024 etalon maintenance window.

@@ -1,0 +1,61 @@
+{
+  "candidates": {
+    "HD 10700": {
+      "dates": {
+        "pre": 31,
+        "post": 5
+      },
+      "pairs": 5,
+      "months": [
+        "10",
+        "11"
+      ]
+    },
+    "HD 10780": {
+      "dates": {
+        "pre": 28,
+        "post": 0
+      },
+      "pairs": 0,
+      "months": []
+    },
+    "HD 4628": {
+      "dates": {
+        "pre": 33,
+        "post": 4
+      },
+      "pairs": 4,
+      "months": [
+        "10",
+        "11"
+      ]
+    },
+    "HD 10476": {
+      "dates": {
+        "pre": 27,
+        "post": 0
+      },
+      "pairs": 0,
+      "months": []
+    },
+    "HD 9407": {
+      "dates": {
+        "pre": 33,
+        "post": 4
+      },
+      "pairs": 3,
+      "months": [
+        "10",
+        "11"
+      ]
+    }
+  },
+  "priority": [
+    "HD 10700",
+    "HD 10780",
+    "HD 4628",
+    "HD 10476",
+    "HD 9407"
+  ],
+  "selected": null
+}

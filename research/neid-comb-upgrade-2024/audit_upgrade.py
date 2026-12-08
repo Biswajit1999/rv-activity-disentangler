@@ -13,7 +13,7 @@ BANDS={'blue_control':(425.,446.),'switch_candidate':(468.,492.),'red_control':(
 def band(nm):
     return next((k for k,(a,b) in BANDS.items() if a<=nm<b),None)
 
-def extract(path,row):
+def extract(path,row,expected_target='HD 185144',expected_mask='G8_espresso.txt'):
     with fits.open(path,memmap=True) as h:
         p=h[0].header;c=h['CCFS'].header; wave=h['SCIWAVE'];w=wave.data
         f=h['SCIFLUX'].data; var=h['SCIVAR'].data
@@ -21,9 +21,9 @@ def extract(path,row):
             raise ValueError('Unexpected wavelength arrays')
         if wave.header['CUNIT1'].lower() not in ('angstrom','angstroms','ang'):
             raise ValueError('Expected wavelengths in angstroms')
-        expected={'OBJECT':'HD 185144','E_VER':'v1.5.2','OBSTYPE':'Sci','OBS-MODE':'HR','DRIFTFUN':'dailymodel0'}
+        expected={'OBJECT':expected_target,'E_VER':'v1.5.2','OBSTYPE':'Sci','OBS-MODE':'HR','DRIFTFUN':'dailymodel0'}
         fails=[k for k,v in expected.items() if p.get(k)!=v]
-        if c.get('CCFMASK')!='G8_espresso.txt':fails.append('CCFMASK')
+        if c.get('CCFMASK')!=expected_mask:fails.append('CCFMASK')
         berv=p.get('SSBRV100')
         if berv is None or not np.isfinite(berv): fails.append('SSBRV100')
         wavecal=p.get('WAVECAL')
@@ -54,7 +54,7 @@ def extract(path,row):
         master_keys=('HR LFC Modes Master','HR Etalon Peak Master','HR ThAr Master')
         masters={k:next((x.partition(': ')[2] for x in history if x.startswith(k+': ')),None) for k in master_keys}
         rec=dict(row,berv=berv,orders=orders,fail=fails,wavecal=wavecal,driftfun=p.get('DRIFTFUN'),
-                 masters=masters,
+                 masters=masters,mask=c.get('CCFMASK'),
                  dqlevel1=None if dq is None else str(dq),dqlevel1_bit54=etalon_flag,
                  science_zptdrift=wave.header.get('ZPTDRIFT'))
     with path.open('rb') as data:rec['sha256']=hashlib.file_digest(data,'sha256').hexdigest()

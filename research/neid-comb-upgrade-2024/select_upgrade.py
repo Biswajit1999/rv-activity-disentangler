@@ -21,8 +21,8 @@ def query(out):
     if not keep: raise ValueError('No matching observations')
     with out.open('w',newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(keep[0]),lineterminator='\n');w.writeheader();w.writerows(keep)
-def choose(rows):
-    for month in ('03','04','05'):
+def choose(rows,months=("03","04","05")):
+    for month in months:
         arrays=[]
         for era in ('pre','post'):
             distinct={}
