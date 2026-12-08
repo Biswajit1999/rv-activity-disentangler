@@ -89,3 +89,5 @@ The [order-level restart audit](research/neid-solar-restart/) compares published
 The [paired stellar control](research/neid-stellar-control/) tests a small matched set of HD 185144 spectra separately, with the per-order S/N sensitivity reported explicitly.
 
 The [expanded two-star test](research/neid-stellar-extended/) holds dates and weights fixed while comparing wavelength coverage. The apparent control-star shift shrinks to near zero when restricted to orders both stars can use.
+
+The [2024 laser-comb follow-up](research/neid-comb-upgrade-2024/) compares the newly covered band with two comparison bands on season-matched HD 185144 spectra, recording the simultaneous change in the etalon master.
