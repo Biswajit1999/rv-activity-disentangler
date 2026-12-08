@@ -85,3 +85,5 @@ Biswajit Jana, 2026. Original code and documentation are released under the MIT 
 ## Solar restart calibration benchmark
 
 The [order-level restart audit](research/neid-solar-restart/) compares published fitted solar RV offsets in blue and reliable laser-comb orders across the 2022 interruption. It checks sign and order selection without treating the corrected RV series as independent measurements.
+
+The [paired stellar control](research/neid-stellar-control/) tests a small matched set of HD 185144 spectra separately, with the per-order S/N sensitivity reported explicitly.
