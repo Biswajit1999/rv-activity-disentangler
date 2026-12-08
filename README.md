@@ -87,3 +87,5 @@ Biswajit Jana, 2026. Original code and documentation are released under the MIT 
 The [order-level restart audit](research/neid-solar-restart/) compares published fitted solar RV offsets in blue and reliable laser-comb orders across the 2022 interruption. It checks sign and order selection without treating the corrected RV series as independent measurements.
 
 The [paired stellar control](research/neid-stellar-control/) tests a small matched set of HD 185144 spectra separately, with the per-order S/N sensitivity reported explicitly.
+
+The [expanded two-star test](research/neid-stellar-extended/) holds dates and weights fixed while comparing wavelength coverage. The apparent control-star shift shrinks to near zero when restricted to orders both stars can use.
