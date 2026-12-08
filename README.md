@@ -81,3 +81,7 @@ The earlier deterministic injection functions remain tested in `src/science.ts` 
 ## Author and license
 
 Biswajit Jana, 2026. Original code and documentation are released under the MIT License. Archive products retain their source terms and required acknowledgement.
+
+## Solar restart calibration benchmark
+
+The [order-level restart audit](research/neid-solar-restart/) compares published fitted solar RV offsets in blue and reliable laser-comb orders across the 2022 interruption. It checks sign and order selection without treating the corrected RV series as independent measurements.
