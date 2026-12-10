@@ -1,0 +1,3 @@
+pair,era,utc_date,object,obsdate,l2filename,l2filepath,swversion
+10-01,pre,2023-10-06,HD 10700,2023-10-06 06:18:59.000001,neidL2_20231006T061859.fits,sci/2023/10/06/l2/pv3/neidL2_20231006T061859.fits,v1.5.2
+10-01,post,2025-10-06,HD 10700,2025-10-06 08:18:14,neidL2_20251006T081814.fits,sci/2025/10/06/l2/pv3/neidL2_20251006T081814.fits,v1.5.2
