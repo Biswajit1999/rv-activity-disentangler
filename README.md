@@ -93,3 +93,9 @@ The [expanded two-star test](research/neid-stellar-extended/) holds dates and we
 The [2024 laser-comb follow-up](research/neid-comb-upgrade-2024/) compares the newly covered band with two comparison bands on season-matched HD 185144 spectra, recording the simultaneous change in the etalon master.
 
 The [Tau Ceti replication](research/neid-comb-replication/) tests the same order fingerprint on a second star, including observations during the 2024 etalon maintenance window.
+
+## Literature comparison: selection and time averaging (2026-12-17)
+
+*Observing the Sun as a Star: Design and Early Results from the NEID Solar Feed* (2022), [AJ DOI 10.3847/1538-3881/ac5622](https://doi.org/10.3847/1538-3881/ac5622), demonstrates that weather selection and time averaging change measured scatter. Its selected commissioning-day daily-bin RMS is not directly comparable with this repository's exposure-level four-night RMS. The [2021–2024 high-level NEID solar products](https://zenodo.org/records/13363762) provide binned RVs, activity indicators and differential-extinction estimates for a separate follow-up. Match BJD conventions and exposure identities; compare on identical exposure/night support before attributing the anomalous night to astrophysics or instrument state. A leave-one-night-out diagnostic is influence analysis, not an activity-removal validation.
+
+Source records screened 2026-12-17; AI-assisted annotation; no new numerical result.
